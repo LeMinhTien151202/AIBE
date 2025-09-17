@@ -1,0 +1,10 @@
+AIBE.Core/bin/
+AIBE.Core/obj/
+AIBE.Service/bin/
+AIBE.Service/obj/
+AIBE.Data/bin/
+AIBE.Data/obj/
+AIBE.WebApi/bin/
+AIBE.WebApi/obj/
+.vs/
+obj/
